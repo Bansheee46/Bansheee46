@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Bansheee46-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bansheee46)
 [![Portfolio](https://img.shields.io/badge/Портфолио-Bansheebbyy-f97316?style=for-the-badge&logo=githubpages&logoColor=white)](https://bansheee46.github.io/Bansheebbyy/)
 [![Email](https://img.shields.io/badge/hello@bbyy.dev-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@bbyy.dev)
-[![Projects](https://img.shields.io/badge/Все_проекты-19_репозиториев-2ea44f?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Bansheee46?tab=repositories)
+[![Projects](https://img.shields.io/badge/Все_проекты-14_репозиториев-2ea44f?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Bansheee46?tab=repositories)
 
 </div>
 
@@ -37,8 +37,8 @@ Three.js, WebGL-шейдеры, GSAP, Canvas, Lenis, Motion. Сцены, кот�
 </td>
 <td width="33%" valign="top">
 
-### 🤖 AI, боты и игры
-Telegram-боты и Mini App, LLM-агенты, движки, Godot 4.3 и Fabric-моды для Minecraft.
+### 🧩 Движки и игры
+Streaming LOD Engine, Fabric-моды для Minecraft, Godot и интерактивные эксперименты.
 
 </td>
 </tr>
@@ -100,10 +100,8 @@ Telegram-боты и Mini App, LLM-агенты, движки, Godot 4.3 и Fabr
 | Направление | Репозитории |
 |---|---|
 | **Web и интерфейсы** | [Bansheebbyy](https://github.com/Bansheee46/Bansheebbyy) · [Scvety](https://github.com/Bansheee46/Scvety) · [Happy Tour](https://github.com/Bansheee46/Happy-tour) · [Volt & Vista](https://github.com/Bansheee46/Volt-Vista) · [Без Изъяна](https://github.com/Bansheee46/bez-izjana) · [Rusoil](https://github.com/Bansheee46/Rusoil_site) · [Damax](https://github.com/Bansheee46/Damax) |
-| **3D и эксперименты** | [LE FAÎTE](https://github.com/Bansheee46/lefaite) · [LE-FA-TE](https://github.com/Bansheee46/LE-FA-TE) · [Armoletto](https://github.com/Bansheee46/armoletto-case) · [SILENE](https://github.com/Bansheee46/silene) · [Golden Ratio](https://github.com/Bansheee46/golden-ratio) · [Etheral Botanical](https://github.com/Bansheee46/Etheral_botanical) |
-| **AI и боты** | [Chatii AI](https://github.com/Bansheee46/chatii-ai) · [girl-agent](https://github.com/Bansheee46/girl-agent) |
-| **Игры и моды** | [Block Hop](https://github.com/Bansheee46/blockhop) · Eskortnitsa *(приватный, 18+)* |
-| **Прототипы и концепты** | [ETHOSIUM](https://github.com/Bansheee46/ethosium) · [VideoHOST](https://github.com/Bansheee46/videohost) |
+| **3D и эксперименты** | [LE FAÎTE](https://github.com/Bansheee46/lefaite) · [LE-FA-TE](https://github.com/Bansheee46/LE-FA-TE) · [Armoletto](https://github.com/Bansheee46/armoletto-case) · [SILENE](https://github.com/Bansheee46/silene) · [Etheral Botanical](https://github.com/Bansheee46/Etheral_botanical) |
+| **Игры и моды** | [Block Hop](https://github.com/Bansheee46/blockhop) — Fabric-мод для Minecraft 1.21.1 |
 
 ---
 

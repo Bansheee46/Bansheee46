@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Bansheebbyy — студия уютных интерфейсов" width="100%" />
+<img src="assets/banner.jpg" alt="Bansheebbyy — digital-студия уютных интерфейсов" width="100%" />
 
 # Привет, я Bansheebbyy
 
@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Bansheee46-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bansheee46)
 [![Portfolio](https://img.shields.io/badge/Портфолио-Bansheebbyy-f97316?style=for-the-badge&logo=githubpages&logoColor=white)](https://bansheee46.github.io/Bansheebbyy/)
 [![Email](https://img.shields.io/badge/hello@bbyy.dev-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@bbyy.dev)
-[![Projects](https://img.shields.io/badge/Все_проекты-14_репозиториев-2ea44f?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Bansheee46?tab=repositories)
+[![Projects](https://img.shields.io/badge/Все_проекты-13_проектов-2ea44f?style=for-the-badge&logo=gitbook&logoColor=white)](https://github.com/Bansheee46?tab=repositories)
 
 </div>
 

@@ -4,7 +4,7 @@
 
 # Привет, я Bansheebbyy
 
-**Digital-студия уютных интерфейсов: сайты, 3D/WebGL, Telegram-боты, игры и немного магии в деталях.**
+**Digital-студия уютных интерфейсов: сайты, 3D/WebGL, интерактивные истории и игры.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Bansheee46-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bansheee46)
 [![Portfolio](https://img.shields.io/badge/Портфолио-Bansheebbyy-f97316?style=for-the-badge&logo=githubpages&logoColor=white)](https://bansheee46.github.io/Bansheebbyy/)
@@ -128,7 +128,7 @@ Streaming LOD Engine, Fabric-моды для Minecraft, Godot и интерак�
 
 <div align="center">
 
-### Сейчас в работе
+### Фокус
 
 **SILENE** — Streaming LOD Engine для «тяжёлых» сайтов, которые остаются лёгкими на слабых устройствах.  
 **Bansheebbyy v4** — портфолио-оболочка с 16 кейсами, звуком и доступностью.
